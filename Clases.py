@@ -147,4 +147,9 @@ def validarf(msj):
         except ValueError:
             print("Ingrese un dato numérico...")
     return valor
--
+
+
+if __name__ == "__main__":
+    print(validarf("Hoola"))
+    j = Paciente()
+    j.asignarCedula(123)
