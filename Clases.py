@@ -109,3 +109,21 @@ class Paciente:
     def eliminarVisita(self,f):
         del self.__visitas[f]  
 
+class Sistema:
+    def __init__(self):
+        self.__pacientes = {} #la llave seria la cedula y el valor el paciente dueño de dicha cedula
+
+    def verificarExiste(self,c):
+        return c in self.__pacientes
+
+    def ingresarPac(self,p):
+        self.__pacientes[p.verCedula()]=p
+
+    def eliminarPac(self,c):
+        del self.__pacientes[c]
+
+    def recuperaPac(self,c):
+        return self.__pacientes[c]
+
+    def cargarGuardar(self):
+        pass
